@@ -20,9 +20,8 @@ console.log(
     ["hello", "world"],
     ["this", "is"],
     ["a", "test"],
-  ]),
-  console.log(nestedArrayReverser([])),
-);
+  ]));
+console.log(nestedArrayReverser([]));
 ```
 
 And its output:
